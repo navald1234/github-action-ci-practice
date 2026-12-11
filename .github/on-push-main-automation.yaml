@@ -3,7 +3,7 @@ name: automatic-run-pipeline-on-main
 
 on:
   push:
-    branch:
+    branches:
       -main
 
 jobs:
