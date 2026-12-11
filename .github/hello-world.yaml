@@ -1,8 +1,13 @@
-name : fctp-hello-world-github-actiom
+
+name: first-hello-world-github-action
+
 on:
-  workflow_dispatch
+  workflow_dispatch:
+
 jobs:
   say-inline-bash:
-    runs_on: ubantu
-    stpes:
-     -run : echo "this is fist hello world using ci manual pipeline"
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Print Hello World
+        run: echo "This is my first Hello World using CI manual pipeline"
