@@ -1,0 +1,8 @@
+name : fctp-hello-world-github-actiom
+on:
+  workflow_dispatch
+jobs:
+  say-inline-bash:
+    runs_on: ubantu
+    stpes:
+     -run : echo "this is fist hello world using ci manual pipeline"
