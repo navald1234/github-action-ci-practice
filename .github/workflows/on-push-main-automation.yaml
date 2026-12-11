@@ -14,17 +14,3 @@ jobs:
       - name: Print Hello World
         run: echo "This is my first Hello World using CI manual pipeline"
 
-name: automatic-run-pipeline-on-main
-
-on:
-  push:
-    branches:
-      -main
-
-jobs:
-  say-inline-bash:
-    runs-on: ubuntu-24.04
-
-    steps:
-      - name: Print Hello World
-        run: echo "This is my first Hello World using CI manual pipeline"
